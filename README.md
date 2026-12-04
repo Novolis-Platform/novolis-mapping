@@ -37,7 +37,7 @@
 
 **Object mapping** for workflows and documents — DI-friendly definitions migrated from `Frank.Mapping`.
 
-Published as `Novolis.Mapping` on GitHub Packages (`2026.1.*`). See [platform-import-plan.md](https://github.com/Novolis-Platform/novolis-governance/blob/main/docs/platform-import-plan.md).
+Published as `Novolis.Mapping` on GitHub Packages (`2027.0.*`). See [platform-import-plan.md](https://github.com/Novolis-Platform/novolis-governance/blob/main/docs/platform-import-plan.md).
 
 ## Package
 
